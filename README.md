@@ -42,5 +42,3 @@ python3 mecanum_pid.py
 | + / - | Tăng, giảm tốc độ lái tay |
 | ESC | Thoát |
 
-
-
