@@ -42,4 +42,5 @@ python3 mecanum_pid.py
 | + / - | Tăng, giảm tốc độ lái tay |
 | ESC | Thoát |
 
-Khi chạy, chương trình ghi log ra file `mecanum_log_*.csv` trong thư mục home.
+
+
